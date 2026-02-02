@@ -1,0 +1,1 @@
+# nesne-tan-ma-sistemi
